@@ -4,22 +4,22 @@ const bodyParser = require('body-parser');
 const cors = require('cors');
 
 const app = express();
-const port = 5000; // Choose your port
+const port = process.env.PORT || 5000; // Updated to use the environment variable for port
 
 // Middleware
 app.use(cors());
 app.use(bodyParser.json());
 
 // MongoDB Connection
-mongoose.connect('mongodb://localhost:27017/', {
+const uri = process.env.MONGODB_URI; // Updated to use the environment variable for MongoDB URI
+
+mongoose.connect(uri, {
   useNewUrlParser: true,
   useUnifiedTopology: true,
-});
-
-const db = mongoose.connection;
-db.on('error', console.error.bind(console, 'connection error:'));
-db.once('open', () => {
+}).then(() => {
   console.log('Connected to MongoDB');
+}).catch((error) => {
+  console.error('connection error:', error);
 });
 
 // Define Schema and Model
