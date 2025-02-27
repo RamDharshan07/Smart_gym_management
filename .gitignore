@@ -1,0 +1,14 @@
+# Local Netlify folder
+.netlify
+
+# Node modules
+node_modules
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# Mac System Files
+.DS_Store
