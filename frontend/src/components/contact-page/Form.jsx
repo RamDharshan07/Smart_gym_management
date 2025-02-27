@@ -21,7 +21,7 @@ function Form() {
     e.preventDefault();
 
     try {
-      await axios.post('http://localhost:5000/api/contact', formData);
+      await axios.post('https://your-project-name.vercel.app/api/contact', formData); // Update to your Vercel backend URL
       alert('Message sent successfully!');
     } catch (error) {
       alert('Failed to send message');

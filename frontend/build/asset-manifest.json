@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a3671256.css",
+    "main.js": "/static/js/main.0eb43018.js",
+    "static/media/running-boy.webp": "/static/media/running-boy.98177346af9172ff4adf.webp",
+    "static/media/cycling.webp": "/static/media/cycling.ffe5626d6e32e1344dfe.webp",
+    "static/media/meditation.webp": "/static/media/meditation.861fa1931629b7c5a5e6.webp",
+    "static/media/img2.webp": "/static/media/img2.4a9ae35d435d5da34d38.webp",
+    "static/media/main.webp": "/static/media/main.316a6a5351108b93345e.webp",
+    "static/media/img1.webp": "/static/media/img1.767f8810c55c2f6a62d7.webp",
+    "static/media/img3.webp": "/static/media/img3.234bd036b9d20da80a42.webp",
+    "static/media/karate.webp": "/static/media/karate.44722c0f0cf457e9eb0c.webp",
+    "static/media/workout.webp": "/static/media/workout.55c203fc2a0c0d6c6d90.webp",
+    "static/media/power.webp": "/static/media/power.baaaa84f52c296c4ec46.webp",
+    "static/media/martial-arts.webp": "/static/media/martial-arts.fbd953cdd3c8ba81f310.webp",
+    "static/media/bg.webp": "/static/media/bg.017cb6e9290bffe9a26d.webp",
+    "static/media/bg-hero.webp": "/static/media/bg-hero.9ef5cb81c719311ac321.webp",
+    "static/media/trainers.png": "/static/media/trainers.fdb39166bd9fd960aac2.png",
+    "static/media/bg-black-title.svg": "/static/media/bg-black-title.9490af22c7ac96d2dfb4.svg",
+    "static/media/bg-red-title.svg": "/static/media/bg-red-title.ba0c7cafb1563885c1bf.svg",
+    "static/media/bg-white-title.svg": "/static/media/bg-white-title.87681394162041e4a45f.svg",
+    "static/media/card-bg.webp": "/static/media/card-bg.522948f44f3d5ab248d7.webp",
+    "static/media/equipments.png": "/static/media/equipments.f102757b82b68f55f831.png",
+    "static/media/background.webp": "/static/media/background.57abc0db4b6c3bce0374.webp",
+    "static/media/bg.png": "/static/media/bg.8d58e9954dea7bc35bc0.png",
+    "static/media/target.png": "/static/media/target.da971912c971d7fe3fbe.png",
+    "static/media/machines.png": "/static/media/machines.377b234bd8a2adfc4675.png",
+    "index.html": "/index.html",
+    "main.a3671256.css.map": "/static/css/main.a3671256.css.map",
+    "main.0eb43018.js.map": "/static/js/main.0eb43018.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a3671256.css",
+    "static/js/main.0eb43018.js"
+  ]
+}
