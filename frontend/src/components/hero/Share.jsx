@@ -5,7 +5,7 @@ function Share() {
     <div className="hidden rotate-[270deg] items-center justify-center gap-4 xl:flex">
       <div className="flex gap-4 text-white">
         <a
-          href="https://www.linkedin.com/in/aswin-krishna-c-p-6b78612bb/" 
+          href="https://www.linkedin.com/in/ram-dharshan-e/"
           target="_blank"
           rel="noopener noreferrer"
           className="transition-colors duration-300 hover:text-red"
@@ -21,7 +21,7 @@ function Share() {
           <FaSquareGithub className="h-auto w-7 rotate-90" />
         </a>
         <a
-          href="https://github.com/ASWINKRISHNACPEEE" 
+          href="https://github.com/RamDharshan07"
           target="_blank"
           rel="noopener noreferrer"
           className="transition-colors duration-300 hover:text-red"

@@ -11,7 +11,7 @@ app.use(cors());
 app.use(bodyParser.json());
 
 // MongoDB Connection
-const uri = process.env.MONGODB_URI; // Updated to use the environment variable for MongoDB URI
+const uri = "mongodb://localhost:27017/"; // Replace with your local MongoDB URI
 
 mongoose.connect(uri, {
   useNewUrlParser: true,
@@ -48,3 +48,5 @@ app.post('/api/contact', async (req, res) => {
 app.listen(port, () => {
   console.log(`Server running on port ${port}`);
 });
+
+// https://www.youtube.com/shorts/h4HxJXjw4Lk

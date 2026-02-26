@@ -37,10 +37,10 @@ function Info() {
             +91 8807301284
           </a>
           <a
-            href="aswinkrishna274@gmail.com"
+            href="mailto:ramdharshan.e@example.com"
             className="block font-medium text-gray-300"
           >
-           aswinkrishna274@gmail.com
+           ramdharshan.e@example.com
           </a>
         </div>
         <div>

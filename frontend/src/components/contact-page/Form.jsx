@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import axios from 'axios';
 
 const inputStyles = `focus border border-gray-100 px-4 py-2`;
@@ -21,7 +21,7 @@ function Form() {
     e.preventDefault();
 
     try {
-      await axios.post('https://your-project-name.vercel.app/api/contact', formData); // Update to your Vercel backend URL
+      await axios.post('http://localhost:5000/api/contact', formData); // Update to your local backend URL
       alert('Message sent successfully!');
     } catch (error) {
       alert('Failed to send message');

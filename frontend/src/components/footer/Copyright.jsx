@@ -9,15 +9,15 @@ function Copyright() {
       <p>
         Designed by{" "}
         <Link
-          to="https://aswinkrishna.netlify.app/"
+          to="/my-app"
           target="_blank"
           className="focus text-red"
         >
-          Aswin Krishna 
+          Ram Dharshan E
         </Link>
       </p>
     </div>
   );
 }
-
+  
 export default Copyright;

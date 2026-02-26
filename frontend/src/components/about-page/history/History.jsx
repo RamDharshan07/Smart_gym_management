@@ -1,4 +1,4 @@
-import TertiaryHeading from "../../headings/TertiaryHeading";
+ import TertiaryHeading from "../../headings/TertiaryHeading";
 
 import mountain from "../../../images/about-page/mountain.png";
 import target from "../../../images/about-page/target.png";

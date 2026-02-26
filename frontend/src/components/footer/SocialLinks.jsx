@@ -11,22 +11,22 @@ const linkStyles =
 const socialMediaLinks = [
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/aswin-krishna-c-p-6b78612bb/", // Replace with your actual Facebook page URL
+    url: "https://www.linkedin.com/in/ram-dharshan-e/",
     icon: <FaLinkedin />,
   },
   {
     name: "Github",
-    url: "https://github.com/ASWINKRISHNACPEEE", // Replace with your actual Twitter profile URL
+    url: "https://github.com/RamDharshan07",
     icon: <FaGithub />,
   },
   {
     name: "Instagram",
-    url: "", // Replace with your actual Pinterest profile URL
+    url: "", // Add your Instagram if desired
     icon: <FaInstagram />,
   },
   {
     name: "Facebook",
-    url: "", // Replace with your actual YouTube channel URL
+    url: "", // Add your Facebook if desired
     icon: <FaFacebookF />,
   },
 ];
